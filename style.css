@@ -1,0 +1,371 @@
+body {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    margin: 0;
+    background-color: #000;
+    color: #fff;
+    overflow: hidden;
+}
+.main {
+    display: flex;
+    height: 100vh;
+}
+.sidebar {
+    background-color: black;
+    width: 270px;
+    border-radius: 1rem;
+    background-color: black;
+    overflow: auto;
+}
+.main-content {
+    background-color: #171717;
+    flex: 1;
+    border-radius: 1rem;
+    overflow: auto;
+    border-radius: 1rem;
+    margin-left: 0.5rem;
+    padding: 0 1.5rem 0 1.3rem;
+    height: 88%;
+}
+.music-player {
+    background-color: black;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    right: 0px;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+.nav {
+    border-radius: 1rem;
+    background-color: #171717;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 75px;
+    padding: 0.5rem 0.75rem;
+}
+.nav-option {
+    line-height: 2rem;
+    opacity: 0.7;
+    padding: 0rem 0rem;
+    background-color: #171717;
+}
+.nav-option:hover {
+    opacity: 1.2;
+}
+.nav-option a {
+    font-size: 0.9rem;
+    margin-left: 1rem;
+}
+.nav-option i {
+    font-size: 1rem;
+    color: white;
+}
+
+.library {
+    border-radius: 1rem;
+     background-color: #171717;
+    height: 100%;
+    margin-top: 0.75rem;
+    padding: 0.5rem 0.5rem;
+}
+.options {
+    padding: 0.25rem 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.lib-option img {
+    height: 1.25rem;
+    width: 1.25rem;
+}
+.icons {
+    display: flex;
+}
+.icons i {
+    margin-right: 1rem;
+    font-size: 1.1rem;
+    opacity: 0.7;
+}
+.icons i:hover {
+    opacity: 1;
+}
+.box {
+    height: 6rem;
+    background-color: #323232;
+    border-radius: 0.75rem;
+    padding: 0.25rem 0.25rem 1rem 1rem;
+    margin-top: 1rem;
+    width: 85%;
+}
+.box2 {
+    height: 8rem;
+    background-color: #323232;
+    border-radius: 0.75rem;
+    padding: 0.25rem 0.25rem 1rem 1rem;
+    margin-top: 1rem;
+    width: 85%;
+}
+.box-p1 {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+.box-p2 {
+    font-size: 0.7rem;
+    opacity: 0.8;
+}
+.badge {
+    background-color: #fff;
+    border: none;
+    border-radius: 1rem;
+    font-weight: 700;
+    padding: 0.2rem 0.75rem;
+    height: 1.5rem;
+    width: fit-content;
+}
+.sticky-nav {
+    position: sticky;
+    top: 0px;
+    background-color: #171717;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 5;
+    padding: 1rem 0 1rem 0;
+}
+.one {
+    margin-left: 0.75rem;
+    display: flex;
+}
+.one img{
+    height: 1.5rem;
+    width: 1.5rem;
+}
+.two {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sticky-nav-item{
+    margin-right: 1rem;
+}
+.dark-badge {
+    background-color: black;
+    color: white;
+}
+.dark-badge i{
+    margin-right: 0.3rem;
+}
+@media (max-width: 1000px){
+    .hide {
+        display: none;
+    }
+}
+.card img {
+    height: 10rem;
+    width: 100%;
+    border-radius: 0.5rem;
+}
+.card {
+    background-color: #252525;
+    width: 144px;
+    height: 245px;
+    border-radius: 0.5rem;
+    padding: 0.8rem;
+    margin-right: 1.2rem;
+    margin-top: 1rem;
+}
+.cards-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.card-tittle {
+    font-weight: 600;
+}
+.card-info {
+    font-size: 0.75rem;
+    opacity: 0.75;
+}
+.footer {
+    height: 220px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.line {
+    border-top: 1px solid white;
+    opacity: 0.4;
+    width: 95%;
+    height: 40%;
+}
+h3 {
+    margin-left: 0.5rem;
+}
+.players {
+    width: 45%;
+}
+.albums {
+    height: 100%;
+    width: 27%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.albums img {
+    height: 2.8rem;
+    width: 3.6rem;
+}
+.song-singer {
+    height: 3.5rem;
+    width: 3rem;
+    text-decoration: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.6rem;
+    flex-direction: column;
+    padding: 0 0.8rem;
+}
+
+.song {
+    font-weight: 500;
+    font-size: 0.6rem;
+}
+.singer {
+    font-size: 0.5rem;
+    opacity: 0.5;
+    margin-top: 0.25rem;
+}
+.singer:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+.song:hover {
+    text-decoration: underline;
+}
+.music-icons {
+    height: 100%;
+    width: 4rem;
+    color: white;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+    opacity: 0.6;
+}
+.music-icons img {
+    height: 1rem;
+    width: 1rem;
+    margin-left: 1rem;
+}
+.music-icons i{
+    font-size: 1rem;
+}
+.music-icons:hover {
+    opacity: 1;
+}
+.play-icons {
+    opacity: 0.7;
+}
+.player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.player-controls img{
+    margin-top: 0.5rem;
+    margin-right: 1.8rem;
+    height: 0.9rem;
+    opacity: 0.7;
+}
+.play-div {
+    height: 1.7rem;
+    width: 1.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.play-icons:hover {
+    opacity: 1;
+}
+.player-controls .play {
+    height: 1.2rem;
+}
+.play:hover {
+    height: 1.6rem;
+    opacity: 1;
+}
+.music-player {
+    display: flex;
+    align-items: center;
+}
+.playback-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.progress-bar {
+    width: 70%;
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+.progress-bar::-webkit-slider-runnable-track {
+    background-color: #ddd;
+    border-radius: 100px;
+    height: 0.15rem;
+}
+.progress-bar::-webkit-slider-thumb {
+    appearance: none;
+    height: 0.7rem;
+    width: 0.7rem;
+    background-color: #4287f5;
+    border-radius: 50%;
+    margin-top: -5px;
+}
+.controls {
+    width: 28%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.controls-icons {
+    margin-top: 0.8rem;
+    height: 2rem;
+    width: 2rem;
+}
+.controls i{
+    font-size: 0.9rem;
+    margin-right: 0.6rem;
+    opacity: 0.8;
+}
+.controls i:hover {
+    opacity: 1;
+    font-size: 1rem;
+}
+.controls input {
+    appearance: none;
+     background-color: transparent;
+    cursor: pointer;
+}
+.controls input::-webkit-slider-thumb {
+     appearance: none;
+    height: 0.8rem;
+    width: 0.8rem;
+    background-color: #4287f5;
+    border-radius: 50%;
+    margin-top: -5px;
+}
+
+.controls input::-webkit-slider-runnable-track {
+    background-color: #ddd;
+    border-radius: 100px;
+    height: 0.28rem;
+}
+
